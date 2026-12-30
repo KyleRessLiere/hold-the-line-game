@@ -1,0 +1,15 @@
+THIRD-PARTY NOTICES FOR HOLD THE LINE
+
+Godot Engine 4.7.2 - MIT licence. The engine is inside HoldTheLine.exe.
+  Full text, with the licences of the parts it includes: GodotEngine.txt
+
+GodotSteam GDExtension 4.24 - MIT licence.
+  File: libgodotsteam.windows.template_release.x86_64.dll. Full text: GodotSteam.txt
+
+Steamworks SDK redistributable - (c) Valve Corporation. All rights reserved.
+  File: steam_api64.dll. Included unchanged under the Steamworks SDK Access Agreement,
+  which allows this file to be distributed along with a game that uses it.
+  Steam and Steamworks are trademarks of Valve. Valve does not endorse this game.
+
+The game uses fonts already installed on your PC and includes none.
+All sounds were made for this game.
